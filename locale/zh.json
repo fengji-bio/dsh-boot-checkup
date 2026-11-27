@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "开机体检",
+    "description": "测量 DSH 启动耗时，体检启动开销开关，生成可粘贴的加速补丁片段。",
+    "detail": "docs/plugin.zh.md"
+  }
+}

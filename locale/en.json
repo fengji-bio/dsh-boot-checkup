@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Boot Doctor",
+    "description": "Measure DSH boot timing, audit startup-cost switches, and generate paste-ready speed-up patch snippets.",
+    "detail": "docs/plugin.zh.md"
+  }
+}
