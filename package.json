@@ -1,6 +1,6 @@
 {
   "name": "dsh-boot-checkup",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "DSH 开机体检：测量启动耗时、体检启动开销开关、生成可直接粘贴的加速补丁片段。",
   "keywords": [
     "dsh",

@@ -18,7 +18,7 @@
 | `trend.deltaMs` | 与上一次**冷启动**记录的 `processUptimeAtApplyMs` 差值（trend 只对比 `freshBoot=true` 的记录） |
 | `trend.pluginChange` | 两次冷启动之间用户插件数变化 `{from, to, delta}`，把耗时涨落与插件增减关联起来 |
 
-历史记录在每次启动时由插件自动追加（同进程 HMR 重载去重），存 `%DSH_HOME%\cache\boot-doctor\history.json`，上限 `historyLimit`（默认 20）条。
+历史记录在每次启动时由插件自动追加（同进程 HMR 重载去重），存 `%DSH_HOME%\cache\boot-checkup\history.json`，上限 `historyLimit`（默认 20）条。
 
 ### 体检项与判定
 
@@ -49,4 +49,4 @@
 ## 边界
 
 - 只读诊断 + 本地小文件写入（cache 目录），无网络请求，不改任何组合配置。
-- 数据统一在 `%DSH_HOME%\cache\boot-doctor\`。
+- 数据统一在 `%DSH_HOME%\cache\boot-checkup\`。

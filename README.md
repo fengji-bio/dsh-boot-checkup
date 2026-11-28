@@ -24,7 +24,7 @@
 
 ## 数据位置与隐私
 
-- 历史/缓存：`%DSH_HOME%\cache\boot-doctor\`（`history.json`、`scan-cache.json`），全部本地，无网络请求。
+- 历史/缓存：`%DSH_HOME%\cache\boot-checkup\`（`history.json`、`scan-cache.json`），全部本地，无网络请求。
 - 配置：`scanProfileFiles`（默认开，关掉可跳过 profile 扫描）、`historyLimit`（默认 20 条）。
 
 ## FAQ
